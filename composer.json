@@ -1,0 +1,23 @@
+{
+    "name": "asaya/wood-sculpture-tools",
+    "description": "PHP library for wood sculpture calculations - volume, weight, drying time and cost calculations for wood carvers and sculptors",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://www.asayasculpture.com",
+    "authors": [
+        {
+            "name": "Asaya",
+            "email": "asaya@onlineinfo.com",
+            "homepage": "https://www.asayasculpture.com"
+        }
+    ],
+    "keywords": ["wood", "sculpture", "carving", "calculator", "woodworking"],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Asaya\\WoodSculptureTools\\": "src/"
+        }
+    }
+}
